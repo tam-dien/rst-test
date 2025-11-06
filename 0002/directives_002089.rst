@@ -1,0 +1,200 @@
+.. file-id: 2089
+.. generated: 2025-11-06T03:45:01.383914Z
+
+Directive Stress Suite
+======================
+
+.. figure:: /images/fig_62.png
+    :align: left
+    :width: 240px
+
+    Test only.
+.. code-block:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 6
+
+.. note::
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Fusce nec tellus sed augue semper porta.
+Fusce nec tellus sed augue semper porta.
+.. code-block:: json
+
+    { "k": "v" }
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+
+.. separator: 7
+
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. code-block:: json
+
+    { "k": "v" }
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 10
+
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. note::
+
+    Nulla quis sem at nibh elementum imperdiet.
+Fusce nec tellus sed augue semper porta.
+.. figure:: /images/fig_87.png
+    :align: left
+    :width: 50%
+
+    Demo figure.
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+
+.. separator: 4
+
+.. figure:: /images/fig_23.png
+    :align: center
+    :width: 120px
+
+    Sample caption.
+
+.. separator: 8
+
+.. admonition:: FYI
+
+    Curabitur sodales ligula in libero.
+Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Curabitur sodales ligula in libero.
+
+.. separator: 9
+
+.. figure:: /images/fig_13.png
+    :align: left
+    :width: 75%
+
+    Sample caption.
+
+.. separator: 10
+
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Nulla quis sem at nibh elementum imperdiet.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+.. bad123::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/example_3.png
+    :alt: example
+    :align: left
+    :width: 480px
+.. admonition:: Important
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Nulla quis sem at nibh elementum imperdiet.
+.. code-block:: python
+print('no indent under code-block')
+.. note::
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. note::
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Curabitur sodales ligula in libero.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+.. image:: /images/example_3.png
+    :alt: diagram
+    :align: left
+    :width: 240px
+
+.. separator: 4
+
+.. code-block:: python
+print('no indent under code-block')
+
+.. separator: 1
+
+.. figure:: /images/fig_54.png
+    :align: left
+    :width: 480px
+
+    Caption with :code:`inline`.
+.. image:: /images/example_9.png
+    :alt: example
+    :align: left
+    :width: 480px
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. code-block:: python
+
+    print('hello')
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Curabitur sodales ligula in libero.
+.. image:: python
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. figure:: /images/fig_30.png
+    :align: left
+    :width: 50%
+
+    Sample caption.
+.. figure:: /images/fig_32.png
+    :align: center
+    :width: 240px
+
+    Performance case.
+.. code-block:: python
+print('no indent under code-block')
+.. admonition:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 7
+
+.. figure:: /images/fig_34.png
+    :align: center
+    :width: 480px
+

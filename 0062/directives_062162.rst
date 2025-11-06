@@ -1,0 +1,200 @@
+.. file-id: 62162
+.. generated: 2025-11-06T03:45:12.790848Z
+
+Directive Stress Suite
+======================
+
+.. figure:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. figure:: /images/fig_67.png
+    :align: center
+    :width: 50%
+
+    Sample caption.
+
+.. separator: 1
+
+.. figure:: /images/fig_22.png
+    :align: center
+    :width: 50%
+
+    Sample caption.
+
+.. separator: 8
+
+.. admonition:: Warning
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 10
+
+.. admonition:: Note
+
+    Nulla quis sem at nibh elementum imperdiet.
+.. figure:: /images/fig_44.png
+    :align: center
+    :width: 75%
+
+    Performance case.
+.. image:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/example_3.png
+    :alt: icon
+    :align: left
+    :width: 240px
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. admonition:: Note
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+Curabitur sodales ligula in libero.
+Duis sagittis ipsum. Praesent mauris.
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. admonition:: Important
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+
+.. separator: 1
+
+.. image:: /images/example_1.png
+    :alt: icon
+    :align: center
+    :width: 480px
+.. note::
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Curabitur sodales ligula in libero.
+Fusce nec tellus sed augue semper porta.
+.. note::
+
+    Curabitur sodales ligula in libero.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. image:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. code-block:: bash
+
+    echo hello
+
+.. separator: 2
+
+.. code-block:: python
+print('no indent under code-block')
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. image:: /images/example_7.png
+    :alt: figure
+    :align: left
+    :width: 480px
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. figure:: /images/fig_36.png
+    :align: center
+    :width: 50%
+
+    Demo figure.
+
+.. separator: 8
+
+.. code-block:: python
+
+    print('hello')
+.. admonition:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. bad123::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+
+.. separator: 9
+
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+
+.. separator: 10
+
+.. image:: /images/example_7.png
+    :alt: diagram
+    :align: right
+    :width: 480px
+
+.. separator: 7
+
+.. code-block:: bash
+
+    echo hello
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Nulla quis sem at nibh elementum imperdiet.
+
+.. separator: 7
+
+.. image:: /images/example_6.png
+    :alt: diagram
+    :align: left
+    :width: 240px
+.. code-block:: json
+
+    { "k": "v" }
+.. figure:: /images/fig_27.png

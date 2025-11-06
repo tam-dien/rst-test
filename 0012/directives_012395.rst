@@ -1,0 +1,200 @@
+.. file-id: 12395
+.. generated: 2025-11-06T03:45:03.215532Z
+
+Directive Stress Suite
+======================
+
+.. admonition:: python
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. image:: /images/example_2.png
+    :alt: figure
+    :align: right
+    :width: 50%
+.. figure:: /images/fig_43.png
+    :align: left
+    :width: 50%
+
+    Caption with *emphasis*.
+.. image:: /images/example_1.png
+    :alt: figure
+    :align: center
+    :width: 480px
+.. figure:: /images/fig_84.png
+    :align: right
+    :width: 120px
+
+    Demo figure.
+
+.. separator: 3
+
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Fusce nec tellus sed augue semper porta.
+.. code-block:: toml
+
+    a = 1
+b = 2
+.. code-block:: text
+
+    console.log("hello")
+.. code-block:: text
+
+    console.log("hello")
+.. code-block:: text
+
+    console.log("hello")
+.. figure:: /images/fig_39.png
+    :align: left
+    :width: 480px
+
+    Caption with *emphasis*.
+.. note::
+
+    Curabitur sodales ligula in libero.
+Fusce nec tellus sed augue semper porta.
+Fusce nec tellus sed augue semper porta.
+
+.. separator: 9
+
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+
+.. separator: 7
+
+.. figure:: /images/fig_94.png
+    :align: center
+    :width: 120px
+
+    Caption with *emphasis*.
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. image:: /images/example_9.png
+    :alt: figure
+    :align: left
+    :width: 50%
+
+.. separator: 6
+
+.. image:: /images/example_7.png
+    :alt: figure
+    :align: right
+    :width: 50%
+.. code-block:: python
+print('no indent under code-block')
+
+.. separator: 10
+
+.. figure:: /images/fig_85.png
+    :align: right
+    :width: 480px
+
+    Caption with *emphasis*.
+
+.. separator: 1
+
+.. code-block:: bash
+
+    echo hello
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. code-block:: python
+print('no indent under code-block')
+.. admonition:: Heads up
+
+    Nulla quis sem at nibh elementum imperdiet.
+Curabitur sodales ligula in libero.
+.. invalid-directive::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. code-block:: python
+print('no indent under code-block')
+.. code-block:: python
+print('no indent under code-block')
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. figure:: /images/fig_85.png
+    :align: right
+    :width: 120px
+
+    Caption with :code:`inline`.
+.. figure:: /images/fig_49.png
+    :align: right
+    :width: 480px
+
+    Sample caption.
+
+.. separator: 3
+
+.. figure:: /images/fig_70.png
+    :align: left
+    :width: 120px
+
+    Demo figure.
+.. figure:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. image:: /images/example_3.png
+    :alt: figure
+    :align: right
+    :width: 120px
+.. note::
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+
+.. separator: 1
+
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/example_6.png
+    :alt: example
+    :align: left
+    :width: 75%
+.. code-block:: python
+print('no indent under code-block')
+
+.. separator: 7
+
+.. code-block:: python

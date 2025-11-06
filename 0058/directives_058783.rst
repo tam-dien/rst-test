@@ -1,0 +1,200 @@
+.. file-id: 58783
+.. generated: 2025-11-06T03:45:11.903811Z
+
+Directive Stress Suite
+======================
+
+.. code-block:: python
+print('no indent under code-block')
+.. admonition:: FYI
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+.. image:: /images/example_7.png
+    :alt: diagram
+    :align: center
+    :width: 75%
+.. code-block:: yaml
+
+    key: value
+.. figure:: /images/fig_66.png
+    :align: left
+    :width: 480px
+
+    Performance case.
+
+.. separator: 9
+
+.. code-block:: python
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. code-block:: toml
+
+    a = 1
+b = 2
+
+.. separator: 4
+
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+
+.. separator: 9
+
+.. code-block:: python
+print('no indent under code-block')
+.. admonition:: FYI
+
+    Curabitur sodales ligula in libero.
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+
+.. separator: 5
+
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+Duis sagittis ipsum. Praesent mauris.
+Nulla quis sem at nibh elementum imperdiet.
+.. figure:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. figure:: /images/fig_95.png
+    :align: right
+    :width: 75%
+
+    Sample caption.
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+
+.. separator: 10
+
+.. code-block:: yaml
+
+    key: value
+.. code-block:: json
+
+    { "k": "v" }
+
+.. separator: 9
+
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 4
+
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+.. image:: /images/example_6.png
+    :alt: icon
+    :align: center
+    :width: 50%
+.. figure:: /images/fig_55.png
+    :align: left
+    :width: 480px
+
+    Test only.
+.. image:: /images/example_6.png
+    :alt: diagram
+    :align: left
+    :width: 50%
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. figure:: /images/fig_52.png
+    :align: center
+    :width: 50%
+
+    Caption with :code:`inline`.
+.. admonition:: Warning
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 2
+
+.. image:: /images/example_2.png
+    :alt: example
+    :align: right
+    :width: 120px
+
+.. separator: 10
+
+.. admonition:: Important
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Nulla quis sem at nibh elementum imperdiet.
+Duis sagittis ipsum. Praesent mauris.
+
+.. separator: 9
+
+.. note::
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Curabitur sodales ligula in libero.
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. figure:: /images/fig_35.png
+    :align: center
+    :width: 50%
+
+    Caption with :code:`inline`.
+.. admonition:: Important
+
+    Nulla quis sem at nibh elementum imperdiet.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+
+.. separator: 1
+
+.. admonition:: Note
+
+    Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+
+.. separator: 2
+
+.. ???::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. image:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 4
+
+.. figure:: /images/fig_11.png

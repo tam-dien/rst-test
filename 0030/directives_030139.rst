@@ -1,0 +1,200 @@
+.. file-id: 30139
+.. generated: 2025-11-06T03:45:06.452128Z
+
+Directive Stress Suite
+======================
+
+.. code-block:: json
+
+    { "k": "v" }
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+.. figure:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. admonition:: FYI
+
+    Fusce nec tellus sed augue semper porta.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+
+.. separator: 3
+
+.. image:: /images/example_5.png
+    :alt: figure
+    :align: center
+    :width: 50%
+.. ???::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+
+.. separator: 7
+
+.. note::
+
+    Nulla quis sem at nibh elementum imperdiet.
+
+.. separator: 8
+
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+
+.. separator: 8
+
+.. figure:: /images/fig_71.png
+    :align: left
+    :width: 480px
+
+    Sample caption.
+.. figure:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. code-block:: text
+
+    console.log("hello")
+
+.. separator: 5
+
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. figure:: /images/fig_32.png
+    :align: left
+    :width: 480px
+
+    Performance case.
+.. code-block:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. code-block:: python
+
+    print('hello')
+.. code-block:: python
+
+    print('hello')
+.. admonition:: Note
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+.. admonition:: FYI
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Duis sagittis ipsum. Praesent mauris.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+Nulla quis sem at nibh elementum imperdiet.
+Nulla quis sem at nibh elementum imperdiet.
+.. note::
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+.. note::
+
+    Nulla quis sem at nibh elementum imperdiet.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. image:: /images/example_6.png
+    :alt: figure
+    :align: right
+    :width: 50%
+
+.. separator: 1
+
+.. note::
+
+    Nulla quis sem at nibh elementum imperdiet.
+Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. code-block:: bash
+
+    echo hello
+.. code-block:: toml
+
+    a = 1
+b = 2
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+.. admonition:: Heads up
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 1
+
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. figure:: /images/fig_91.png
+    :align: center
+    :width: 480px
+
+    Test only.
+.. code-block:: yaml
+
+    key: value
+.. XXX::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+Fusce nec tellus sed augue semper porta.
+Curabitur sodales ligula in libero.
+
+.. separator: 2
+
+.. figure:: /images/fig_64.png
+    :align: right
+    :width: 480px
+
+    Performance case.
+.. figure:: /images/fig_96.png
+    :align: right
+    :width: 75%
+
+    Demo figure.
+.. figure:: 
+    :unknown-opt: foo
+    :width 240px

@@ -1,0 +1,200 @@
+.. file-id: 18114
+.. generated: 2025-11-06T03:45:04.291863Z
+
+Directive Stress Suite
+======================
+
+.. figure:: /images/fig_61.png
+    :align: left
+    :width: 240px
+
+    Caption with :code:`inline`.
+.. figure:: /images/fig_51.png
+    :align: center
+    :width: 240px
+
+    Caption with :code:`inline`.
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+Nulla quis sem at nibh elementum imperdiet.
+.. admonition:: Warning
+
+    Curabitur sodales ligula in libero.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+
+.. separator: 4
+
+.. figure:: /images/fig_35.png
+    :align: center
+    :width: 50%
+
+    Performance case.
+
+.. separator: 7
+
+.. figure:: /images/fig_92.png
+    :align: right
+    :width: 50%
+
+    Performance case.
+
+.. separator: 3
+
+.. figure:: /images/fig_73.png
+    :align: left
+    :width: 240px
+
+    Sample caption.
+
+.. separator: 9
+
+.. bad123::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. admonition:: Important
+
+    Nulla quis sem at nibh elementum imperdiet.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+.. separator: 8
+
+.. bad123::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+
+.. separator: 2
+
+.. figure:: /images/fig_86.png
+    :align: center
+    :width: 120px
+
+    Demo figure.
+.. figure:: /images/fig_97.png
+    :align: right
+    :width: 240px
+
+    Test only.
+.. image:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 5
+
+.. invalid-directive::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. admonition:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. XXX::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. image:: /images/example_1.png
+    :alt: figure
+    :align: center
+    :width: 50%
+
+.. separator: 3
+
+.. note::
+
+    Curabitur sodales ligula in libero.
+
+.. separator: 3
+
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+.. code-block:: bash
+
+    echo hello
+.. admonition:: Warning
+
+    Duis sagittis ipsum. Praesent mauris.
+Nulla quis sem at nibh elementum imperdiet.
+.. image:: /images/example_1.png
+    :alt: diagram
+    :align: center
+    :width: 120px
+.. figure:: /images/fig_28.png
+    :align: right
+    :width: 120px
+
+    Caption with *emphasis*.
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+.. figure:: /images/fig_27.png
+    :align: left
+    :width: 480px
+
+    Performance case.
+
+.. separator: 8
+
+.. figure:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 5
+
+.. admonition:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. image:: /images/x.png
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 10
+
+.. figure:: /images/fig_36.png
+    :align: right
+    :width: 50%
+
+    Sample caption.
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+Duis sagittis ipsum. Praesent mauris.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. figure:: /images/x.png

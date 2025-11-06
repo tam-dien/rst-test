@@ -1,0 +1,200 @@
+.. file-id: 42316
+.. generated: 2025-11-06T03:45:08.706871Z
+
+Directive Stress Suite
+======================
+
+.. admonition:: Important
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. figure:: /images/fig_98.png
+    :align: left
+    :width: 480px
+
+    Performance case.
+.. admonition:: FYI
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Mauris massa. Vestibulum lacinia arcu eget nulla.
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. code-block:: yaml
+
+    key: value
+.. ???::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. admonition:: Note
+
+    Fusce nec tellus sed augue semper porta.
+Fusce nec tellus sed augue semper porta.
+Duis sagittis ipsum. Praesent mauris.
+.. note::
+
+    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+.. image:: /images/example_7.png
+    :alt: example
+    :align: right
+    :width: 480px
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. no_such::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+
+.. separator: 10
+
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. note::
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. figure:: /images/fig_56.png
+    :align: left
+    :width: 480px
+
+    Caption with *emphasis*.
+.. image:: /images/example_9.png
+    :alt: figure
+    :align: left
+    :width: 240px
+
+.. separator: 10
+
+.. note::
+
+    Fusce nec tellus sed augue semper porta.
+Duis sagittis ipsum. Praesent mauris.
+.. code-block:: rust
+
+    fn main() { println!("hello"); }
+.. note::
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. admonition:: Note
+
+    Fusce nec tellus sed augue semper porta.
+.. note::
+
+    Duis sagittis ipsum. Praesent mauris.
+.. code-block:: python
+print('no indent under code-block')
+.. image:: /images/example_2.png
+    :alt: diagram
+    :align: left
+    :width: 120px
+.. note::
+    First line.
+    Second line.
+Paragraph immediately without blank line
+.. admonition:: FYI
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
+.. figure:: /images/x.png
+    :width: 200px
+  Caption has wrong indent
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. code-block:: json
+
+    { "k": "v" }
+
+.. separator: 8
+
+.. code-block:: yaml
+
+    key: value
+.. figure:: /images/fig_75.png
+    :align: left
+    :width: 75%
+
+    Sample caption.
+
+.. separator: 3
+
+.. code-block:: python
+
+    print('hello')
+
+.. separator: 10
+
+.. image:: /images/example_3.png
+    :alt: diagram
+    :align: center
+    :width: 75%
+.. image:: /images/y.png
+    :width: 120px
+    :width: 240px
+    :align: sideways
+.. image:: /images/example_8.png
+    :alt: figure
+    :align: left
+    :width: 120px
+.. ???::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. figure:: /images/fig_55.png
+    :align: center
+    :width: 120px
+
+    Performance case.
+.. XXX::
+    option1: value
+   bad_indent_option: oops
+
+    Body text but options are malformed.
+.. note::
+
+    Nulla quis sem at nibh elementum imperdiet.
+.. image:: 
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+.. admonition:: Warning
+
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+.. admonition:: python
+    :unknown-opt: foo
+    :width 240px
+    :align=left
+    :alt: sample
+
+    Content with misconfigured options.
+
+.. separator: 5
+
+.. note::
+
+    Mauris massa. Vestibulum lacinia arcu eget nulla.
